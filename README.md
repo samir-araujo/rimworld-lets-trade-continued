@@ -15,7 +15,7 @@ It adds 25 caravan and orbital traders and lets you choose how often each trader
 ## Changes from the original
 
 - Updated for RimWorld 1.6 and 1.7.
-- HugsLib and Harmony are not required. Settings are in `Options → Mod Settings → Let's Trade!`.
+- HugsLib and Harmony are not required. Settings are in `Options → Mod Settings → Let's Trade! (Continued)`.
 - Trader frequencies use the base game's scale, so traders from DLCs and other mods keep their share.
 - Clothing, art, spacer weapon and exotic stock use the game's current trade categories.
 - The original's Combat Extended patch is not included.

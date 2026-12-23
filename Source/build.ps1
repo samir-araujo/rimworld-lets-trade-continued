@@ -24,7 +24,7 @@ Build-Version '1.7' $managed.FullName
 
 $target = Join-Path $Game 'Mods\lets-trade-continued'
 foreach ($dir in '1.6', '1.7', 'Defs', 'Languages', 'Patches') {
-    robocopy "$mod\$dir" "$target\$dir" /MIR /NJH /NJS /NDL /NFL /NP | Out-Null
+    robocopy "$mod\$dir" "$target\$dir" /MIR /R:2 /W:1 /NJH /NJS /NDL /NFL /NP | Out-Null
     if ($LASTEXITCODE -ge 8) { throw "Falha ao copiar $dir" }
 }
 # About nao e espelhado, para preservar o PublishedFileId.txt criado pela Steam.

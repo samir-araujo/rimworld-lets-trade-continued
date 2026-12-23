@@ -118,7 +118,7 @@ namespace LetsTradeContinued
 
         public override string SettingsCategory()
         {
-            return "Let's Trade!";
+            return "Let's Trade! (Continued)";
         }
 
         public override void WriteSettings()
