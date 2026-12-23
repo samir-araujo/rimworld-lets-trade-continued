@@ -8,5 +8,6 @@
     <exclude>CLAUDE.md</exclude>
     <exclude>Source</exclude>
     <exclude>Workshop.bbcode</exclude>
+    <exclude>Workshop.pt-BR.bbcode</exclude>
   </Excluded>
 </Configuration>
