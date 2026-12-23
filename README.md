@@ -26,7 +26,7 @@ Disable the original first; the two cannot run together. Trader def names are un
 
 ## Building
 
-Run `Source/build.ps1`. It needs the Visual Studio Build Tools, the `Krafs.Rimworld.Ref` 1.6.4633 NuGet package, and an installed copy of RimWorld 1.7.
+Run `Source/build.ps1`. It builds both versions and copies only the mod's own files to the game's `Mods/lets-trade-continued` folder; pass `-Game <path>` if RimWorld is installed elsewhere. It needs the Visual Studio Build Tools, the `Krafs.Rimworld.Ref` 1.6.4633 NuGet package, and an installed copy of RimWorld 1.7.
 
 ## Credits and rights
 

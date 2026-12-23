@@ -1,7 +1,8 @@
-# Compila uma DLL por versao do jogo usando o Roslyn do Visual Studio Build Tools.
+# Compila uma DLL por versao do jogo usando o Roslyn do Visual Studio Build Tools
+# e copia para a pasta de mods do jogo somente o que faz parte do mod.
+param([string]$Game = 'C:\Program Files (x86)\Steam\steamapps\common\RimWorld')
 $ErrorActionPreference = 'Stop'
 $mod  = Split-Path $PSScriptRoot
-$game = Split-Path (Split-Path $mod)
 $pk   = "$env:USERPROFILE\.nuget\packages"
 $csc  = 'C:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools\MSBuild\Current\Bin\Roslyn\csc.exe'
 function Build-Version($version, $refs) {
@@ -20,3 +21,14 @@ Build-Version '1.6' (Get-ChildItem "$pk\krafs.rimworld.ref\1.6.4633\ref\net472\*
 # 1.7: assemblies do proprio jogo instalado (.NET 10)
 $managed = Get-ChildItem "$game\*.dll" | Where-Object { try { [void][Reflection.AssemblyName]::GetAssemblyName($_.FullName); $true } catch { $false } }
 Build-Version '1.7' $managed.FullName
+
+$target = Join-Path $Game 'Mods\lets-trade-continued'
+foreach ($dir in '1.6', '1.7', 'Defs', 'Languages', 'Patches') {
+    robocopy "$mod\$dir" "$target\$dir" /MIR /NJH /NJS /NDL /NFL /NP | Out-Null
+    if ($LASTEXITCODE -ge 8) { throw "Falha ao copiar $dir" }
+}
+# About nao e espelhado, para preservar o PublishedFileId.txt criado pela Steam.
+Copy-Item "$mod\About\*" "$target\About\" -Force
+Copy-Item "$mod\README.md" $target -Force
+"Copiado para $target"
+exit 0
