@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Let's Trade! (Continued)</name>
+  <author>Samir Araujo (fork), PyxlyTurtle and zhrocks11 (original)</author>
+  <url>https://github.com/samir-araujo/rimworld-lets-trade-continued</url>
+  <packageId>SamirAraujo.LetsTradeContinued</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>NOTICE TO THE ORIGINAL AUTHORS: if PyxlyTurtle (earthyturtle) or zhrocks11 asks, this mod will be deleted. This is an unofficial fork and does not claim that they gave their consent.
+
+An independent fork of Let's Trade! for RimWorld 1.6 and 1.7.
+
+Adds 25 caravan and orbital traders and lets you choose how often each trader appears, including the base game's own caravans and trade ships.
+
+What changed in this fork:
+- Updated for RimWorld 1.6 and 1.7.
+- HugsLib and Harmony are not required. Settings use the game's own mod settings menu.
+- Trader frequencies use the base game's scale, so traders from DLCs and other mods keep their share.
+
+Do not enable it together with the original mod.
+
+Original mod created by PyxlyTurtle (earthyturtle) and later maintained by zhrocks11:
+https://steamcommunity.com/sharedfiles/filedetails/?id=2373633407</description>
+  <loadAfter>
+    <li>Ludeon.RimWorld</li>
+    <li>Ludeon.RimWorld.Royalty</li>
+    <li>Ludeon.RimWorld.Ideology</li>
+    <li>Ludeon.RimWorld.Biotech</li>
+    <li>Ludeon.RimWorld.Anomaly</li>
+    <li>Ludeon.RimWorld.Odyssey</li>
+  </loadAfter>
+  <incompatibleWith>
+    <li>zhrocks11.letstrade</li>
+    <li>zhrocks11.letstrade_copy</li>
+  </incompatibleWith>
+</ModMetaData>
