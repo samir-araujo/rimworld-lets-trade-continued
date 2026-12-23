@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <name>Let's Trade! (Continued)</name>
-  <author>Samir Araujo (fork), PyxlyTurtle and zhrocks11 (original)</author>
+  <author>Samir Araujo (SujiroKimimame, fork), PyxlyTurtle and zhrocks11 (original)</author>
   <url>https://github.com/samir-araujo/rimworld-lets-trade-continued</url>
   <packageId>SamirAraujo.LetsTradeContinued</packageId>
   <supportedVersions>

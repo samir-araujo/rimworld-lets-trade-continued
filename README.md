@@ -32,6 +32,6 @@ Run `Source/build.ps1`. It needs the Visual Studio Build Tools, the `Krafs.Rimwo
 
 - **PyxlyTurtle (earthyturtle):** original author ([source repository](https://github.com/earthyturtle/LetsTrade))
 - **zhrocks11:** maintainer of the later versions
-- **Samir Araujo:** this fork
+- **Samir Araujo (SujiroKimimame):** this fork
 
 The trader definitions and translations come from the original mod and remain the work of their authors. The original has no formal license file, and its description asks people not to re-upload it without consent. See the notice at the top of this page.
