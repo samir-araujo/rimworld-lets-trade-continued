@@ -28,6 +28,10 @@ Disable the original first; the two cannot run together. Trader def names are un
 
 Run `Source/build.ps1`. It builds both versions and copies only the mod's own files to the game's `Mods/lets-trade-continued` folder; pass `-Game <path>` if RimWorld is installed elsewhere. It needs the Visual Studio Build Tools, the `Krafs.Rimworld.Ref` 1.6.4633 NuGet package, and an installed copy of RimWorld 1.7.
 
+## License
+
+The code of this fork is licensed under the [GNU GPL v3](LICENSE). The trader definitions and translations that come from the original mod are not covered by it; see below.
+
 ## Credits and rights
 
 - **PyxlyTurtle (earthyturtle):** original author ([source repository](https://github.com/earthyturtle/LetsTrade))

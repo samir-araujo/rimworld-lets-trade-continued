@@ -6,6 +6,7 @@
     <exclude>.gitignore</exclude>
     <exclude>.vscode</exclude>
     <exclude>CLAUDE.md</exclude>
+    <exclude>LICENSE</exclude>
     <exclude>Source</exclude>
     <exclude>Workshop.bbcode</exclude>
     <exclude>Workshop.pt-BR.bbcode</exclude>
