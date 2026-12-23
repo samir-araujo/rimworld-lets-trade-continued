@@ -1,3 +1,5 @@
+![Let's Trade! (Continued)](About/Preview.png)
+
 # Let's Trade! (Continued)
 
 > [!IMPORTANT]
